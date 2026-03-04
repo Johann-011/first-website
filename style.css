@@ -1,0 +1,18 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    transition: background-color 0.5s;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
